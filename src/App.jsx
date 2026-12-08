@@ -7,7 +7,7 @@ import TrackPage from "./pages/TrackPage.jsx";
 import { tracks } from "./data/tracks.js";
 import Auth from "./pages/Auth.jsx";
 import Dashboard from "./pages/Dashboard.jsx";
-import LearningWorkspace from "./pages/Learningworkspace.jsx";
+import LearningWorkspace from "./pages/LearningWorkspace.jsx";
 import Internship from "./pages/Internship.jsx";
 import Internshipcycle from "./pages/Internshipcycle.jsx";
 import Portfolio from "./pages/Portfolio.jsx";
